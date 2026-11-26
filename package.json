@@ -1,0 +1,9 @@
+{
+  "name": "hackseller",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hack Seller: vendedor digital de consórcio (SDR com IA, WhatsApp, ligações e Google Forms)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
